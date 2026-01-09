@@ -39,3 +39,20 @@
 
 # debug information files
 *.dwo
+
+# CLion configuration dir
+.idea
+
+# Build artifacts
+cmake-build-*
+
+# logging artifacts
+logs
+
+# JuJuTsu
+# While this isn't technically needed since jj ignores it's own files by default.
+# and git ignores it by default because it has a ,gitignore that turns it into
+# an empty directory.
+# I'd perfer to see it greyed out in my IDE
+.jj
+
